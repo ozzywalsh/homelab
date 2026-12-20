@@ -31,7 +31,7 @@ spec:
     spec:
       containers:
         - name: speedtest-tracker
-          image: lscr.io/linuxserver/speedtest-tracker:1.15.3@sha256:a62b3c8c14a34be43512085dae5a40b1193bdaa92ed7e73486c22a557802bf7c
+          image: lscr.io/linuxserver/speedtest-tracker:1.15.3@sha256:fb45b0240177ecf5c7462f707aec70ae93c392611badf8ffdc6efd0a96772015
           imagePullPolicy: IfNotPresent
 
           ports:
